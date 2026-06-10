@@ -10,6 +10,8 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-inter: var(--font-inter);
+  --font-playfair: var(--font-playfair);
   --animate-marquee: marquee 50s linear infinite;
   --animate-marquee-reverse: marquee-reverse 50s linear infinite;
 }
